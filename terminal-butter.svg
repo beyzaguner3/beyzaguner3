@@ -1,19 +1,18 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="64" viewBox="0 0 1200 64" role="img" aria-label="bachelorarbeit: LLMs → bibliometrische analysegraphen | kaggle: 3. platz von 32 teams · 99,1 % accuracy | suche werkstudentenstelle: software · data · ai">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="64" viewBox="0 0 1200 64" role="img" aria-label="bachelorarbeit: LLMs → bibliometrische analysegraphen | aktuell: webapp mit vue.js · fastapi · postgresql | suche werkstudentenstelle: software · data · ai">
 <style>
- .t { font: 500 22px Consolas, 'Courier New', monospace; fill: #fbcfe8; white-space: pre; }
- .cur { fill: #f472b6; animation: blink 1s steps(1) infinite; }
+ .t { font: 500 22px Consolas, 'Courier New', monospace; fill: #F6E3A1; white-space: pre; }
+ .cur { fill: #F6E3A1; animation: blink 1s steps(1) infinite; }
  @keyframes blink { 50% { opacity: 0 } }
  @keyframes w0 { 0.00% { width:0; animation-timing-function: steps(56,end) } 14.67% { width:750px; animation-timing-function: step-end } 33.03% { width:750px; animation-timing-function: step-end } 33.33%,100% { width:0 } }
  .c0 { animation: w0 15s infinite; }
- @keyframes w1 { 0% { width:0; animation-timing-function: step-end } 33.33% { width:0; animation-timing-function: steps(50,end) } 48.00% { width:670px; animation-timing-function: step-end } 66.37% { width:670px; animation-timing-function: step-end } 66.67%,100% { width:0 } }
+ @keyframes w1 { 0% { width:0; animation-timing-function: step-end } 33.33% { width:0; animation-timing-function: steps(52,end) } 48.00% { width:697px; animation-timing-function: step-end } 66.37% { width:697px; animation-timing-function: step-end } 66.67%,100% { width:0 } }
  .c1 { animation: w1 15s infinite; }
  @keyframes w2 { 0% { width:0; animation-timing-function: step-end } 66.67% { width:0; animation-timing-function: steps(50,end) } 81.33% { width:670px; animation-timing-function: step-end } 99.70% { width:670px; animation-timing-function: step-end } 100.00%,100% { width:0 } }
  .c2 { animation: w2 15s infinite; }
  @media (prefers-reduced-motion: reduce) { .c0 { animation:none; width:1200px } .c1,.c2 { animation:none } .cur { animation:none } }
 </style>
-<rect width="1200" height="64" rx="14" fill="#140a1f"/>
-<rect x="0.5" y="0.5" width="1199" height="63" rx="14" fill="none" stroke="#db2777" stroke-opacity="0.45"/>
+<rect width="1200" height="64" rx="14" fill="#2B2118"/>
 <clipPath id="k0"><rect class="c0" x="36" y="0" width="0" height="64"/></clipPath><text x="40" y="41" clip-path="url(#k0)" class="t">&gt; bachelorarbeit: LLMs → bibliometrische analysegraphen<tspan class="cur"> ▍</tspan></text>
-<clipPath id="k1"><rect class="c1" x="36" y="0" width="0" height="64"/></clipPath><text x="40" y="41" clip-path="url(#k1)" class="t">&gt; kaggle: 3. platz von 32 teams · 99,1 % accuracy<tspan class="cur"> ▍</tspan></text>
+<clipPath id="k1"><rect class="c1" x="36" y="0" width="0" height="64"/></clipPath><text x="40" y="41" clip-path="url(#k1)" class="t">&gt; aktuell: webapp mit vue.js · fastapi · postgresql<tspan class="cur"> ▍</tspan></text>
 <clipPath id="k2"><rect class="c2" x="36" y="0" width="0" height="64"/></clipPath><text x="40" y="41" clip-path="url(#k2)" class="t">&gt; suche werkstudentenstelle: software · data · ai<tspan class="cur"> ▍</tspan></text>
 </svg>
