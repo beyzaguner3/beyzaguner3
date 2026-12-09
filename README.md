@@ -1,9 +1,9 @@
 <p align="center">
-  <img src="banner.svg" alt="Beyza Nur Güner – Software · Data · AI" width="100%">
+  <img src="./banner.svg?v=2" alt="Beyza Nur Güner – Software · Data · AI" width="100%">
 </p>
 
 <p align="center">
-  <img src="terminal.svg" alt="Bachelorarbeit mit LLMs · Kaggle 3. Platz · suche Werkstudentenstelle" width="100%">
+  <img src="./terminal.svg?v=2" alt="Bachelorarbeit mit LLMs · Kaggle 3. Platz · suche Werkstudentenstelle" width="100%">
 </p>
 
 <p align="center">
