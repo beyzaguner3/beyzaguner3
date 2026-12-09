@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-label="Beyza Nur Güner – Software · Data · AI">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b1426"/>
+      <stop offset="1" stop-color="#16294a"/>
+    </linearGradient>
+    <linearGradient id="line" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#38bdf8"/>
+      <stop offset="1" stop-color="#a78bfa"/>
+    </linearGradient>
+    <linearGradient id="area" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#38bdf8" stop-opacity="0.25"/>
+      <stop offset="1" stop-color="#38bdf8" stop-opacity="0"/>
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#ffffff" stroke-opacity="0.05"/>
+    </pattern>
+    <clipPath id="reveal">
+      <rect class="reveal" x="560" y="0" width="0" height="300"/>
+    </clipPath>
+  </defs>
+  <style>
+    .title { font: 700 54px 'Segoe UI', Helvetica, Arial, sans-serif; fill: #f8fafc; }
+    .sub   { font: 500 24px 'Segoe UI', Helvetica, Arial, sans-serif; fill: #93c5fd; letter-spacing: 1px; }
+    .small { font: 400 17px 'Segoe UI', Helvetica, Arial, sans-serif; fill: #94a3b8; }
+    .fade1 { opacity: 0; animation: fade 1s ease-out 0.2s forwards; }
+    .fade2 { opacity: 0; animation: fade 1s ease-out 0.8s forwards; }
+    .fade3 { opacity: 0; animation: fade 1s ease-out 1.4s forwards; }
+    .reveal { animation: grow 2.6s ease-in-out 0.6s forwards; }
+    .chart { stroke-dasharray: 1400; stroke-dashoffset: 1400; animation: draw 2.6s ease-in-out 0.6s forwards; }
+    .pt { opacity: 0; animation: pop 0.4s ease-out forwards; }
+    .pulse { transform-box: fill-box; transform-origin: center; animation: pulse 2.4s ease-in-out infinite; }
+    .orbit { transform-origin: 1110px 50px; animation: spin 14s linear infinite; }
+    .cursor { animation: blink 1s steps(1) infinite; }
+    @keyframes fade  { to { opacity: 1; } }
+    @keyframes grow  { to { width: 640px; } }
+    @keyframes draw  { to { stroke-dashoffset: 0; } }
+    @keyframes pop   { to { opacity: 1; } }
+    @keyframes pulse { 0%,100% { transform: scale(1); opacity: .9; } 50% { transform: scale(1.8); opacity: .3; } }
+    @keyframes spin  { to { transform: rotate(360deg); } }
+    @keyframes blink { 50% { opacity: 0; } }
+    @media (prefers-reduced-motion: reduce) {
+      .fade1,.fade2,.fade3,.pt { animation: none; opacity: 1; }
+      .chart { animation: none; stroke-dashoffset: 0; }
+      .reveal { animation: none; width: 640px; }
+      .pulse,.orbit,.cursor { animation: none; }
+    }
+  </style>
+
+  <rect width="1200" height="300" rx="18" fill="url(#bg)"/>
+  <rect width="1200" height="300" rx="18" fill="url(#grid)"/>
+
+  <!-- Text -->
+  <text class="title fade1" x="64" y="128">Beyza Nur Güner</text>
+  <text class="sub fade2" x="66" y="174">Software · Data · AI<tspan class="cursor" fill="#a78bfa"> ▍</tspan></text>
+  <text class="small fade3" x="66" y="218">Informatik B.Sc. @ Philipps-Universität Marburg</text>
+  <text class="small fade3" x="66" y="244">Python · Java · Machine Learning · LLMs</text>
+
+  <!-- Zeitreihe, die sich aufbaut -->
+  <g clip-path="url(#reveal)">
+    <path d="M580 250 L620 222 L660 232 L700 196 L740 206 L780 168 L820 184 L860 150 L900 162 L940 128 L980 140 L1020 110 L1060 122 L1100 96 L1140 104 L1140 270 L580 270 Z" fill="url(#area)"/>
+  </g>
+  <path class="chart" d="M580 250 L620 222 L660 232 L700 196 L740 206 L780 168 L820 184 L860 150 L900 162 L940 128 L980 140 L1020 110 L1060 122 L1100 96 L1140 104"
+        fill="none" stroke="url(#line)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <g fill="#e0f2fe">
+    <circle class="pt" style="animation-delay:.9s"  cx="700"  cy="196" r="4"/>
+    <circle class="pt" style="animation-delay:1.3s" cx="860"  cy="150" r="4"/>
+    <circle class="pt" style="animation-delay:1.8s" cx="1020" cy="110" r="4"/>
+    <circle class="pt" style="animation-delay:2.4s" cx="1140" cy="104" r="4"/>
+  </g>
+  <circle class="pulse" cx="1140" cy="104" r="8" fill="none" stroke="#a78bfa" stroke-width="2"/>
+
+  <!-- kleiner Satellit im Orbit -->
+  <circle cx="1110" cy="50" r="26" fill="none" stroke="#ffffff" stroke-opacity="0.08" stroke-dasharray="3 6"/>
+  <g class="orbit">
+    <g transform="translate(1136 50)">
+      <rect x="-4" y="-4" width="8" height="8" rx="1.5" fill="#f8fafc"/>
+      <rect x="-15" y="-2.5" width="9" height="5" fill="#38bdf8"/>
+      <rect x="6" y="-2.5" width="9" height="5" fill="#38bdf8"/>
+    </g>
+  </g>
+</svg>
