@@ -7,7 +7,7 @@
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/beyza-guner-b58608304"><img src="https://img.shields.io/badge/LinkedIn-5A0F1F?style=for-the-badge&logo=linkedin&logoColor=F6E3A1" alt="LinkedIn"></a>
+  <a href="https://www.linkedin.com/in/beyza-nur-guener"><img src="https://img.shields.io/badge/LinkedIn-5A0F1F?style=for-the-badge&logo=linkedin&logoColor=F6E3A1" alt="LinkedIn"></a>
 </p>
 
 ### Über mich
