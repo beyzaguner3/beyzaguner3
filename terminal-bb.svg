@@ -11,7 +11,7 @@
  .c2 { animation: w2 15s infinite; }
  @media (prefers-reduced-motion: reduce) { .c0 { animation:none; width:1200px } .c1,.c2 { animation:none } .cur { animation:none } }
 </style>
-<rect width="1200" height="64" rx="14" fill="#2B2118"/>
+<rect width="1200" height="64" rx="14" fill="#6D1A36"/>
 <clipPath id="k0"><rect class="c0" x="36" y="0" width="0" height="64"/></clipPath><text x="40" y="41" clip-path="url(#k0)" class="t">&gt; bachelorarbeit: LLMs → bibliometrische analysegraphen<tspan class="cur"> ▍</tspan></text>
 <clipPath id="k1"><rect class="c1" x="36" y="0" width="0" height="64"/></clipPath><text x="40" y="41" clip-path="url(#k1)" class="t">&gt; aktuell: webapp mit vue.js · fastapi · postgresql<tspan class="cur"> ▍</tspan></text>
 <clipPath id="k2"><rect class="c2" x="36" y="0" width="0" height="64"/></clipPath><text x="40" y="41" clip-path="url(#k2)" class="t">&gt; suche werkstudentenstelle: software · data · ai<tspan class="cur"> ▍</tspan></text>
